@@ -73,7 +73,7 @@ Then a few lines down change the line that says: `xp *= diff > int32(sWorld->get
 Now in the same directory in Player.cpp look for the following: 
 ![image](https://github.com/user-attachments/assets/e9229f25-6a44-4027-9eab-83b37df13b0f)
 
-We are going to change it to the following:
+Directly below the uint32 XP = 0 we are going to add the following:
 
                 uint32 guid = Player::GetGUID();
                 uint32 newrate = 0;
