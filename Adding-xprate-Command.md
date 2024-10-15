@@ -52,7 +52,7 @@ That's it for that file.  Next we move onto src\server\database\Database\Impleme
 ![image](https://github.com/user-attachments/assets/81175016-32fe-4e97-b62b-5557f32ba6dd)
 
 Then into src\server\database\Database\Implementation\CharDatabase.cpp we add the following right below the last prepared statement.
-    PrepareStatement(CHAR_UPD_XPRATE, "INSERT INTO character_xprate (id, xprate) VALUES(?, ?) ON DUPLICATE KEY UPDATE xprate=?", CONNECTION_ASYNC);
+    `PrepareStatement(CHAR_UPD_XPRATE, "INSERT INTO character_xprate (id, xprate) VALUES(?, ?) ON DUPLICATE KEY UPDATE xprate=?", CONNECTION_ASYNC);`
 
 Next open up src\server\game\Entities\Player\KillRewarder.cpp and at around line 134 at the top of void KillRewarder::RewardXP right after uint32 xp(_xp) add the following 
 
