@@ -106,7 +106,7 @@ Now we need to go into src\server\game\World\World.h and look for the following 
 Next is World.cpp and look for the following block and add the highlighted section
 ![image](https://github.com/user-attachments/assets/470d051e-1aa0-4635-9c11-c57ea01a10ca)
 
-Next up we need to open up our database and create a new table under our characters database.  Create a table named character_xprate with two rows in it named id which is an int unsigned and xprate which is just an int.
+Next up we need to open up our database and create a new table under our characters database.  Create a table named character_xprate with two rows in it named id which is an int unsigned and xprate which is just an int.  Set the id as the primary key.
 
 Next we need to go into trinity_strings in the world database and add a new row with this in content_default:  Current Rate: %u  Take note of the entry number that gets generated.  Absolutely DO NOT LET IT USE ENTRY NUMBER 0.  It's a good idea to first create a new entry and for the content put DO NOT USE!  This particular entry gets ignored by the core so we cannot put anything that we need in there.  
 
